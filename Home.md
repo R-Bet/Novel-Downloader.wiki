@@ -1,3 +1,5 @@
+#Detailed usage instructions: 
+
 **This application downloads web novel chapters from websites.**
 _**Full video of usage [here](https://youtu.be/JstP6V9F5Fo).**_
 
